@@ -4,4 +4,4 @@ Tempest Citadel is a multiplayer map designed for Deathmatch game modes that all
 
 About page:
 
-*[Map Plans](https://github.com/Jiocolon313/JioColon-Quake-Map/wiki/Tempest-Citadel)
+* [Map Plans](https://github.com/Jiocolon313/JioColon-Quake-Map/wiki/Tempest-Citadel)
