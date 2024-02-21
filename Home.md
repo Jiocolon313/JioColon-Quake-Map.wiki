@@ -4,4 +4,4 @@ Tempest Citadel is a multiplayer map designed for Deathmatch game modes that all
 
 About page:
 
-* [Plan out of Map](../../Tempest Citadel)
+*
