@@ -14,9 +14,13 @@ When it came to the levels choice in gameplay I wanted to add aspects shown in t
 
 When it comes to the outside game play of my map I wanted to give the players choices right off the bat to test how each player chooses whether or not a more passive safe option for game play is what they would prefer as outside there would be multiple ways for the player to approach getting around the map using stair ways under ground to get to passage ways inside the citadel main building or possibly around to the other side of the map.
 
-I also wanted to equalize ammunition consumption and gain to both inner and outdoor to combat the possibility of an unfavorable strategy or one that might give to much of an advantage 
+I also wanted to equalize ammunition consumption and gain to both inner and outdoor to combat the possibility of an unfavorable strategy or one that might give to much of an advantage.
 
 ![Screenshot (335)](https://github.com/Jiocolon313/JioColon-Quake-Map/assets/91509576/cf481b94-43fa-49c3-bf2b-368f342f1574)
+
+I also wanted to experiment and use an idea of giving players small weapons to pick up around the map. I wanted to try this out as I wanted to test and see how variety encouraged player choice. As since this map uses long and medium range I wanted to give those who might not benefit in certain aspects more of a chance to win gun fights and score kills.
+
+This is only a test aspect as I do not want to encourage possible unfair map designs or options and only encourage good player behavior and rewards to risks players are making in gun fights.
 
 
 ![Screenshot (336)](https://github.com/Jiocolon313/JioColon-Quake-Map/assets/91509576/2f6fddcb-44d4-4869-a536-ead7e63339d8)
