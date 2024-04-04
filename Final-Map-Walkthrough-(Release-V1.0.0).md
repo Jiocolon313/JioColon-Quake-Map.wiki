@@ -8,3 +8,6 @@ The map has reached completion and is available for play! Below I have included 
 ## Video:
 
 Vide Link:
+
+https://github.com/Jiocolon313/JioColon-Quake-Map/assets/91509576/9c000d45-219c-4be3-b259-79c3e9c07146
+
